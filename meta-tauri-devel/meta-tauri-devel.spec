@@ -1,4 +1,4 @@
-Name:           tauri-devel
+Name:           meta-tauri-devel
 Version:        1.0
 Release:        1%{?dist}
 Summary:        Meta-package for Tauri development dependencies
@@ -29,6 +29,4 @@ for building Tauri applications.
 %files
 
 %changelog
-* Sun Nov 23 2025 Mart Roosmaa <mart@roosmaa.net> 1.0-1
-- add tauri-devel meta package
 
