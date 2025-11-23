@@ -29,3 +29,6 @@ for building Tauri applications.
 %files
 
 %changelog
+* Sun Nov 23 2025 Mart Roosmaa <mart@roosmaa.net> 1.0-1
+- add tauri-devel meta package
+
